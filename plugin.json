@@ -1,0 +1,18 @@
+{
+  "name": "agy-skill-git",
+  "displayName": "Antigravity Git Skill Pack",
+  "version": "1.0.0",
+  "description": "Git Fast-Forward 동기화(git-ff-sync), PR/MR 생성(git-mrq), 안전한 Pull(git-pull) CLI 기반 Git 운영 스킬 세트입니다.",
+  "author": {
+    "name": "ai-agents-srp-hub"
+  },
+  "repository": "https://github.com/ai-agents-srp-hub/agy-skill-git",
+  "license": "Apache-2.0",
+  "icon": "./assets/logo.svg",
+  "skills": "./.agents/skills",
+  "suggestedPrompts": [
+    "현재 저장소를 Fast-Forward 동기화해 줘",
+    "현재 브랜치에서 develop 브랜치로 MR/PR을 생성해 줘",
+    "원격 저장소의 최신 변경사항을 안전하게 pull해 줘"
+  ]
+}
